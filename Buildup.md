@@ -4,7 +4,7 @@ Part  | Height
 ------------- | -------------
 Water  | 22cm
 Electronics  | 17cm
-Soil | 48cm 
-Watering | 7cm
+Soil | 42cm 
+Watering | 7.5cm
 Spacer | unknown
 Lighting | 7.5cm
